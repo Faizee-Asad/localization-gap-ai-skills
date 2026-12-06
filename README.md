@@ -1,19 +1,21 @@
-# Research Paper — The Localization Gap in AI Agent Skills
+# The Localization Gap in AI Agent Skills Ecosystems
 
-**Paper:** [paper.md](./paper.md) — full text, ready to read on GitHub
+**Full paper:** [paper.md](./paper.md)
 
 **Title:** The Localization Gap in AI Agent Skills Ecosystems: Evidence from Large-Scale Audits and a Case Study of BharatSkills, an India-First Intervention
 
-**Author:** Asad Faizee (Noor Infotech, Malegaon) — https://github.com/Faizee-Asad
+**Author:** Asad Faizee — Noor Infotech, Malegaon, Maharashtra, India
+**GitHub:** https://github.com/Faizee-Asad
+**Case-study project:** https://github.com/Faizee-Asad/BharatSkills
 
-## Ek line me
-84,700 AI skills audit me Hindi skills = 0 mili. Ye paper wahi gap prove karta hai (GST/UPI/DPDP bhi missing) aur BharatSkills (35 skills) ko uska solution case-study banake present karta hai.
+## Abstract (short)
 
-## GitHub pe dalne ke steps (naya repo banao to)
-1. GitHub → New repository → naam: `localization-gap-ai-skills` (ya `research-paper-bharatskills`)
-2. Public rakho, README add mat karo (ye wali file hi README hai)
-3. Files upload karo: `README.md` aur `paper.md` — dono is folder me ready hain
-4. Repo description: `Research paper: 0 Hindi skills in 84,700 audited AI agent skills — the localization gap & BharatSkills case study`
-5. Topics: `research-paper`, `ai-agents`, `localization`, `hindi`, `india`, `llm`, `bharatskills`
+An audit of ~84,700 AI agent skills found zero native Hindi skills. Official small-business tools also miss Indian workflows — GST, UPI, WhatsApp Business, DPDP and PF/ESI. This paper documents that three-layer gap (language, regulation, utility) and presents BharatSkills — 35 open-source, India-first skills — as a case study and a replicable model for other underserved regions.
 
-Purane BharatSkills repo me dalna hai to `paper/` folder bana ke dono files wahan bhi chalengi.
+## Keywords
+
+AI agents, agent skills, localization, Hindi, Hinglish, India, LLM, GST, UPI, digital inclusion
+
+## How to cite
+
+> Faizee, A. (2026). *The Localization Gap in AI Agent Skills Ecosystems: Evidence from Large-Scale Audits and a Case Study of BharatSkills, an India-First Intervention.* Preprint, GitHub.
